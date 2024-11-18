@@ -206,7 +206,7 @@ There are additional parameters you may be interested in, such as:
 
 - **minSize**: The minimal size of a gene set to test. Pathways below this threshold are excluded.
 - **maxSize**: The maximum size of a gene set to test. Pathways above this threshold are excluded.
-- **scoreType**: The default is ‘std’, where the enrichment score is computed normally. However, you can also use one-tailed tests if you are only interested in positive (‘pos’) enrichment – so only pathways that are overrepresented – or negative (‘neg’) enrichment – to only get pathways that are underrepresented in your list of genes.
+- **scoreType**: The default is `std`, where the enrichment score is computed normally. However, you can also use one-tailed tests if you are only interested in positive (`pos`) enrichment – so only pathways that are overrepresented – or negative (`neg`) enrichment – to only get pathways that are underrepresented in your list of genes.
 
 
 
