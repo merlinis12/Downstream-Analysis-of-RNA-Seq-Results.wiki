@@ -191,7 +191,9 @@ The results of GSEA are similar to overrepresentation analysis, but with the add
 
 ### 5.1 GSEA in R with `fgsea`
 
-The `fgsea` package in R provides a fast and efficient method for performing preranked Gene Set Enrichment Analysis (GSEA). It enables precise and rapid calculation of extremely low GSEA p-values across a collection of gene sets. The p-value estimation employs an adaptive multi-level split Monte Carlo approach. For a detailed explanation of the algorithm, refer to [this preprint](https://www.biorxiv.org/content/10.1101/060012v3).
+The `fgsea` package in R provides a fast and efficient method for performing preranked Gene Set Enrichment Analysis (GSEA). It enables precise and rapid calculation of extremely low GSEA p-values across a collection of gene sets. The p-value estimation employs an adaptive multi-level split Monte Carlo approach. For a detailed explanation of the algorithm, refer to [this preprint](https://www.biorxiv.org/content/10.1101/060012v3). 
+
+[Here](https://merlinis12.github.io/Downstream-Analysis-of-RNA-Seq-Results/R_demo.html) you can find the full hands-on code in R.
 
 Essentially, there are two things you need to perform preranked gene set enrichment analysis with `fgsea`.
 
