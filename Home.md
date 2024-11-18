@@ -45,15 +45,15 @@ You will learn more about each component as we go along.
 ![](https://github.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/blob/main/images/pea_workflow.png?raw=true)
 
 PEA helps answer questions like:
-> **Is our list of differentially expressed genes enriched with genes involved in the IL-6 synthesis pathway?**
+> **Is our list of differentially expressed genes enriched with genes involved in Cardiac Muscle Contraction pathway?**
 
 To test this, we use a contingency table comparing the fraction of genes in the pathway vs. those outside of it (background).
 
 Here’s an example using 30 genes:
 - 15 DEGs
-- 12 out of those 15 DEGs are involved in IL-6 production. We could quite confidently say that our gene list is enriched with genes involved in IL-6 production.
+- 12 out of those 15 DEGs are involved in Cardiac Muscle Contraction. We could quite confidently say that our gene list is enriched with genes involved in Cardiac Muscle Contraction.
 
-We can statistically test this using Fisher’s Exact Test to check if the IL-6 production pathway is overrepresented.
+We can statistically test this using Fisher’s Exact Test to check if the Cardiac Muscle Contraction pathway is overrepresented.
 
 >  [!IMPORTANT]  
 > A low p-value indicates enrichment, but **check the specific genes** involved—are they positive or negative regulators?
