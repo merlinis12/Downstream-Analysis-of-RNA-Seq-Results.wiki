@@ -83,9 +83,9 @@ PEA involves testing multiple pathways, which introduces a risk of finding signi
 >A set of related genes. A ‘pathway gene set’ includes all genes in a pathway. Gene sets can be based on various relationships between genes.
 
 **Common Gene Sets Databases**:
-- **Gene Ontology** [(GO)](https://geneontology.org/): Focuses on biological processes, molecular functions, and cellular components (many species including humans).
+- Gene Ontology[(GO)](https://geneontology.org/): Focuses on biological processes, molecular functions, and cellular components (many species including humans).
 - Kyoto Encyclopedia of Genes and Genomes ([KEGG](https://www.genome.jp/kegg/)): Primarily concerned with metabolic pathways (many species including humans).
-- [**Reactome**](https://reactome.org/): A curated database of human molecular pathways (only humans).
+- [Reactome](https://reactome.org/): A curated database of human molecular pathways (only humans).
   
 
 | **Aspect**                | **Gene Ontology (GO)**                               | **KEGG**                                         | **Reactome**                                        |
@@ -103,7 +103,8 @@ PEA involves testing multiple pathways, which introduces a risk of finding signi
 | **URL**                    | [Gene Ontology](https://www.geneontology.org/)       | [KEGG](https://www.kegg.jp/)                     | [Reactome](https://reactome.org/)                   |
 
 
-** Gene Ontology (GO)**
+**Gene Ontology (GO)**
+
 Gene Ontology is a controlled vocabulary for describing gene functions. It consists of three ontologies:
 1. **Biological Processes (BP)**: Describes large biological pathways or events (e.g., "cell cycle").
 2. **Molecular Functions (MF)**: Describes molecular activities (e.g., "protein kinase activity").
