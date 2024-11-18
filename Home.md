@@ -17,6 +17,7 @@ Building on the foundation of identifying differentially expressed genes (DEGs) 
 Differential gene expression (DGE) analysis is an essential step in RNA-seq data analysis. The goal is to identify DEGs between two conditions. For example, in the [previous workshop](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R), we studied the difference in gene expression between airway smooth muscle cells from healthy individuals and those treated with dexamethasone.
 
 ### The Challenge:
+
 After performing DGE, you might be left with a long list of DEGs.
 
 :pinched_fingers: How do we start interpreting these results?
@@ -36,6 +37,7 @@ After performing DGE, you might be left with a long list of DEGs.
 > **Pathway enrichment analysis** compares your gene list to a background list to check if certain pathways are overrepresented.
 
 ### PEA Workflow:
+
 1. **Gene List**: This could be your differentially expressed genes which you want to summarize.
 2. **Background Gene List**: For example, all genes in the human genome.
 3. **Gene Sets**: Groups of related genes associated with specific pathways or diseases.
@@ -45,6 +47,7 @@ You will learn more about each component as we go along.
 ![](https://github.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/blob/main/images/pea_workflow.png?raw=true)
 
 PEA helps answer questions like:
+
 > **Is our list of differentially expressed genes enriched with genes involved in Cardiac Muscle Contraction pathway?**
 
 To test this, we use a contingency table comparing the fraction of genes in the pathway vs. those outside of it (background).
@@ -58,13 +61,13 @@ We can statistically test this using Fisher’s Exact Test to check if the Cardi
 >  [!IMPORTANT]  
 > A low p-value indicates enrichment, but **check the specific genes** involved—are they positive or negative regulators?
 
-#### Pathway Enrichment in Action:
+
 > [!CAUTION]  
 > A low p-value **doesn’t mean** the pathway is upregulated. You need to check if the genes are promoting or inhibiting the pathway.
 
 ---
 
-### Multiple Testing Correction
+**Multiple Testing Correction**
 
 PEA involves testing multiple pathways, which introduces a risk of finding significant results by chance. This is addressed by using a **multiple testing correction** method, such as **Benjamini-Hochberg (BH)**.
 
@@ -83,9 +86,12 @@ PEA involves testing multiple pathways, which introduces a risk of finding signi
 >A set of related genes. A ‘pathway gene set’ includes all genes in a pathway. Gene sets can be based on various relationships between genes.
 
 **Common Gene Sets Databases**:
+
 - Gene Ontology[(GO)](https://geneontology.org/): Focuses on biological processes, molecular functions, and cellular components (many species including humans).
 - Kyoto Encyclopedia of Genes and Genomes ([KEGG](https://www.genome.jp/kegg/)): Primarily concerned with metabolic pathways (many species including humans).
 - [Reactome](https://reactome.org/): A curated database of human molecular pathways (only humans).
+
+
   
 
 | **Aspect**                | **Gene Ontology (GO)**                               | **KEGG**                                         | **Reactome**                                        |
@@ -114,6 +120,7 @@ Gene Ontology is a controlled vocabulary for describing gene functions. It consi
 > **GO Terms Hierarchy**: GO terms are organized hierarchically, where broader terms are parents to more specific ones.
 
 **Selecting Background Genes**
+
 Choosing the right background gene set is crucial for accurate pathway enrichment analysis. There are gene sets for diseases, tissues, transcription factors, and more.
 
 > [!WARNING]  
@@ -165,7 +172,7 @@ The significance of each pathway is measured by calculating the probability that
 >
 > **Gene Set Enrichment Analysis (GSEA)** is a method used to determine whether a predefined set of genes shows statistically significant differences in expression between two biological conditions. GSEA does not rely on a threshold (like fold-change) and instead assesses whether the genes in a set are overrepresented at the extremes of a ranked list of genes.
 
-**Steps in GSEA**
+**Steps in GSEA:**
 
 - **Rank the genes** based on their differential expression.
 - **Predefine gene sets**: These could be biological pathways, gene ontology (GO) terms, or other gene collections.
@@ -269,7 +276,11 @@ After performing Gene Set Enrichment Analysis (GSEA) using the `fgsea` package, 
 
 
 ### 5.2 No-Code Alternative: GOrilla
-GOrilla (Gene Ontology enRIchment anaLysis and visuaLizAtion tool) enables enrichment analysis through a web interface.
+
+> :brain: TO REMEMBER
+>
+> GOrilla (Gene Ontology enRIchment anaLysis and visuaLizAtion tool) enables enrichment analysis through a web interface.
+
 1. Access [GOrilla](http://cbl-gorilla.cs.technion.ac.il/).
 2. Upload our [ranked gene list](https://raw.githubusercontent.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/refs/heads/main/data/ranked_gene_symbols.csv).
 3. Select the organism and analysis type (e.g., single-ranked list).
