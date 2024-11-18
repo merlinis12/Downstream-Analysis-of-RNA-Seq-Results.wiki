@@ -41,7 +41,7 @@ After performing DGE, you might be left with a long list of DEGs.
 
 You will learn more about each component as we go along.
 
-**INSERT THE PICTURE!!!!!!!!!!!!!!!!!!!!!!!!**
+![](https://github.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/blob/main/images/pea_workflow.png?raw=true)
 
 PEA helps answer questions like:
 > **Is our list of differentially expressed genes enriched with genes involved in the IL-6 synthesis pathway?**
