@@ -78,7 +78,11 @@ PEA involves testing multiple pathways, which introduces a risk of finding signi
 
 ## <span style="color: LightSkyBlue">3. Gene Sets and Databases</span>
 
-### Common Gene Sets Databases:
+> :brain: TO REMEMBER
+>
+>A set of related genes. A ‘pathway gene set’ includes all genes in a pathway. Gene sets can be based on various relationships between genes.
+
+** Common Gene Sets Databases**:
 - **Gene Ontology** [(GO)](https://geneontology.org/): Focuses on biological processes, molecular functions, and cellular components (many species including humans).
 - Kyoto Encyclopedia of Genes and Genomes ([KEGG](https://www.genome.jp/kegg/)): Primarily concerned with metabolic pathways (many species including humans).
 - [**Reactome**](https://reactome.org/): A curated database of human molecular pathways (only humans).
@@ -99,7 +103,7 @@ PEA involves testing multiple pathways, which introduces a risk of finding signi
 | **URL**                    | [Gene Ontology](https://www.geneontology.org/)       | [KEGG](https://www.kegg.jp/)                     | [Reactome](https://reactome.org/)                   |
 
 
-#### Gene Ontology (GO)
+** Gene Ontology (GO)**
 Gene Ontology is a controlled vocabulary for describing gene functions. It consists of three ontologies:
 1. **Biological Processes (BP)**: Describes large biological pathways or events (e.g., "cell cycle").
 2. **Molecular Functions (MF)**: Describes molecular activities (e.g., "protein kinase activity").
@@ -108,7 +112,7 @@ Gene Ontology is a controlled vocabulary for describing gene functions. It consi
 > [!NOTE]  
 > **GO Terms Hierarchy**: GO terms are organized hierarchically, where broader terms are parents to more specific ones.
 
-### Selecting Background Genes
+**Selecting Background Genes**
 Choosing the right background gene set is crucial for accurate pathway enrichment analysis. There are gene sets for diseases, tissues, transcription factors, and more.
 
 > [!WARNING]  
@@ -119,6 +123,10 @@ Choosing the right background gene set is crucial for accurate pathway enrichmen
 
 
 ## <span style="color: LightSkyBlue"> 4. Gene List</span>
+
+> :brain: TO REMEMBER
+>
+>**Gene List** is the list of genes derived from an omics experiment that is input to pathway enrichment analysis.
 
 Gene expression analysis results often look like this:
 
