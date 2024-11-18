@@ -152,7 +152,9 @@ The significance of each pathway is measured by calculating the probability that
 
 ## <span style="color: aqua;">5. Gene Set Enrichment Analysis (GSEA)</span>
 
-Gene Set Enrichment Analysis (GSEA) is a method used to determine whether a predefined set of genes shows statistically significant differences in expression between two biological conditions. GSEA does not rely on a threshold (like fold-change) and instead assesses whether the genes in a set are overrepresented at the extremes of a ranked list of genes.
+> :brain: TO REMEMBER
+>
+> **Gene Set Enrichment Analysis (GSEA)** is a method used to determine whether a predefined set of genes shows statistically significant differences in expression between two biological conditions. GSEA does not rely on a threshold (like fold-change) and instead assesses whether the genes in a set are overrepresented at the extremes of a ranked list of genes.
 
 **Steps in GSEA**
 
@@ -268,7 +270,9 @@ GOrilla (Gene Ontology enRIchment anaLysis and visuaLizAtion tool) enables enric
 
 ## <span style="color: aqua;">6. Protein-Protein Interaction (PPI) Networks</span>
 
-Protein-Protein Interaction (PPI) networks are powerful tools for understanding how proteins work together within cells. By integrating **differentially expressed genes (DEGs)** into these networks, we can uncover functional relationships and gain deeper insights into biological processes and pathways.
+> :brain: TO REMEMBER
+>
+> **Protein-Protein Interaction (PPI)** networks are powerful tools for understanding how proteins work together within cells. By integrating **DEGs** into these networks, we can uncover functional relationships and gain deeper insights into biological processes and pathways.
 
 :pinched_fingers: **What is STRING?**
 
@@ -299,8 +303,9 @@ https://www.bioconductor.org/packages/devel/bioc/vignettes/cogena/inst/doc/cogen
 
 https://cran.r-project.org/web/packages/DTSEA/vignettes/DTSEA.html
 
-### 4.1 Introduction
-Drug repurposing identifies existing drugs that could target pathways or genes of interest. RNA-seq data helps uncover potential targets by linking DEGs to known drug-gene interactions.
+> :brain: TO REMEMBER
+>
+> **Drug repurposing** identifies existing drugs that could target pathways or genes of interest. RNA-seq data helps uncover potential targets by linking DEGs to known drug-gene interactions.
 
 To perform drug repurposing in R using a list of differentially expressed genes, you can leverage packages like "DrugVsDisease" or "enrichR" to compare your gene expression signature against large drug perturbation datasets like the [LINCS L1000](https://lincsportal.ccs.miami.edu/signatures/datasets/LDG-1188), identifying drugs that show a significantly reversed expression pattern compared to your disease gene set, essentially indicating potential therapeutic applications for those drugs in the disease context. 
 
