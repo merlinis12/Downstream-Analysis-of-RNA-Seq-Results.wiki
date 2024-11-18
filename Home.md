@@ -234,11 +234,24 @@ ggplot(fgsea_results, aes(reorder(pathway, NES), NES)) +
   coord_flip() +
   labs(title = "GSEA Results", x = "Pathway", y = "Normalized Enrichment Score")
 ```
+
+:pinched_fingers: **How to Interpret `fgsea` Results?**
+
+After performing Gene Set Enrichment Analysis (GSEA) using the `fgsea` package, we obtain the following key outputs:
+
+1. **Pathway Name**: The name of each gene set or pathway tested.
+2. **Enrichment Score (ES)**: Measures the degree to which a pathway is overrepresented at the top or bottom of the ranked gene list.
+3. **Normalized Enrichment Score (NES)**: The ES normalized across all gene sets, accounting for differences in pathway sizes, making it comparable across analyses.
+4. **p-value**: The probability that the observed enrichment score is due to random chance.
+5. **Adjusted p-value (q-value)**: Corrected p-value to account for multiple testing using methods like Benjamini-Hochberg.
+6. **Leading Edge Genes**: Subset of genes that contribute most to the enrichment signal.
+
 > [!IMPORTANT]
-> **How to Interpret GSEA Results**
-> - *NES (Normalized Enrichment Score)*: Higher scores indicate more significant enrichment.
-> - *p-value*: Determines the statistical significance of the enrichment.
-> - *FDR (False Discovery Rate)*: A corrected p-value to account for multiple testing.
+>- Pathways with a **low q-value** (e.g., < 0.05) are considered significantly enriched in your ranked gene list.
+>- **Positive NES** indicates pathways enriched with upregulated genes, while **negative NES** indicates pathways enriched with downregulated genes.
+>- The **leading edge genes** provide insights into the core contributors driving the enrichment of each pathway.
+
+
 
 
 ### 5.2 No-Code Alternative: GOrilla
