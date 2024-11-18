@@ -168,7 +168,7 @@ Gene Set Enrichment Analysis (GSEA) is a method used to determine whether a pred
 
 Genes are ranked by some score that combines **differential expression** and **direction of change**. A common ranking method is:
 
-$$**Ranking = Sign(log2FoldChange) * -log10(p-value)**$$
+$$**Ranking = Sign(log2FoldChange) * -log10(Pvalue)**$$
 
 This gives us a ranked list that orders genes by significance and the direction of change (upregulated or downregulated).
 
