@@ -260,7 +260,7 @@ After performing Gene Set Enrichment Analysis (GSEA) using the `fgsea` package, 
 ### 5.2 No-Code Alternative: GOrilla
 GOrilla (Gene Ontology enRIchment anaLysis and visuaLizAtion tool) enables enrichment analysis through a web interface.
 1. Access [GOrilla](http://cbl-gorilla.cs.technion.ac.il/).
-2. Upload a ranked gene list.
+2. Upload our [ranked gene list](https://raw.githubusercontent.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/refs/heads/main/data/ranked_gene_list.csv).
 3. Select the organism and analysis type (e.g., single-ranked list).
 4. Explore enriched GO terms and export results.
 
