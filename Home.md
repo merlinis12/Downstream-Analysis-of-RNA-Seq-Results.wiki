@@ -239,7 +239,8 @@ ggplot(fgsea_results, aes(reorder(pathway, NES), NES)) +
 > - *NES (Normalized Enrichment Score)*: Higher scores indicate more significant enrichment.
 > - *p-value*: Determines the statistical significance of the enrichment.
 > - *FDR (False Discovery Rate)*: A corrected p-value to account for multiple testing.
-> - 
+
+
 ### 5.2 No-Code Alternative: GOrilla
 GOrilla (Gene Ontology enRIchment anaLysis and visuaLizAtion tool) enables enrichment analysis through a web interface.
 1. Access [GOrilla](http://cbl-gorilla.cs.technion.ac.il/).
