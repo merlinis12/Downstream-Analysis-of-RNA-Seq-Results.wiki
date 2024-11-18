@@ -260,7 +260,7 @@ After performing Gene Set Enrichment Analysis (GSEA) using the `fgsea` package, 
 ### 5.2 No-Code Alternative: GOrilla
 GOrilla (Gene Ontology enRIchment anaLysis and visuaLizAtion tool) enables enrichment analysis through a web interface.
 1. Access [GOrilla](http://cbl-gorilla.cs.technion.ac.il/).
-2. Upload our [ranked gene list](https://raw.githubusercontent.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/refs/heads/main/data/ranked_gene_list.csv).
+2. Upload our [ranked gene list](https://raw.githubusercontent.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/refs/heads/main/data/ranked_gene_symbols.csv).
 3. Select the organism and analysis type (e.g., single-ranked list).
 4. Explore enriched GO terms and export results.
 
@@ -283,6 +283,11 @@ STRING also allows you to perform **clustering** and **pathway enrichment analys
 
 
 Ready to get started? Let’s dive into some hands-on PPI analysis using the [STRING Database](https://string-db.org/).
+
+We are going to look at the following data:
+1. CRISPLD2: a glucocorticoid responsive gene that modulates cytokine function in airway smooth muscle cells;
+2. A subset of our [ranked DEGs](https://raw.githubusercontent.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/refs/heads/main/data/ranked_gene_symbols.csv);
+3. The [DEGs list with the rank](https://raw.githubusercontent.com/merlinis12/Downstream-Analysis-of-RNA-Seq-Results/refs/heads/main/data/gene_list_with_ranks.csv).
 
 
 
