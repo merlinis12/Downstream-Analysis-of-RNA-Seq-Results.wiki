@@ -5,7 +5,7 @@
 
 Building on the foundation of identifying differentially expressed genes (DEGs) from our [previous workshop](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki), it's time to unlock the biological meaning behind those findings. In this session, we'll dive into powerful downstream analyses to uncover the rich insights hidden in your RNA-seq data.
 
-### Key Learning Goals:
+### Key Learning Goals
 - Conduct [Gene Set Enrichment Analysis (GSEA)](#5-gene-set-enrichment-analysis-gsea) for pathway-level insights.
 - Build [Protein-Protein Interaction (PPI) Networks](#6-protein-protein-interaction-ppi-networks) to explore functional connections between genes.
 - Explore [drug repurposing](#7-drug-repurposing) opportunities based on RNA-seq data.
@@ -16,7 +16,7 @@ Building on the foundation of identifying differentially expressed genes (DEGs) 
 
 Differential gene expression (DGE) analysis is an essential step in RNA-seq data analysis. The goal is to identify DEGs between two conditions. For example, in the [previous workshop](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R), we studied the difference in gene expression between airway smooth muscle cells from healthy individuals and those treated with dexamethasone.
 
-### The Challenge:
+**he Challenge:**
 
 After performing DGE, you might be left with a long list of DEGs.
 
