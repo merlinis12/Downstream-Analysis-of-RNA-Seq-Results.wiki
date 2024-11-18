@@ -5,9 +5,9 @@
 After identifying differentially expressed genes (DEGs) as we did in the [previous workshop](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki), it’s critical to interpret these findings in a biological context. In this workshop, we will explore downstream analyses you can perform using RNA-seq data.
 
 ### Key Learning Goals:
-- Conduct [Gene Set Enrichment Analysis (GSEA)](#2-gene-set-enrichment-analysis-gsea) for pathway-level insights.
-- Build [Protein-Protein Interaction (PPI) Networks](#3-protein-protein-interaction-ppi-networks) to explore functional connections between genes.
-- Explore drug repurposing opportunities based on RNA-seq data.
+- Conduct [Gene Set Enrichment Analysis (GSEA)](#5-gene-set-enrichment-analysis-gsea) for pathway-level insights.
+- Build [Protein-Protein Interaction (PPI) Networks](#6-protein-protein-interaction-ppi-networks) to explore functional connections between genes.
+- Explore [drug repurposing](#7-drug-repurposing) opportunities based on RNA-seq data.
 
 ---
 
@@ -248,8 +248,6 @@ GOrilla (Gene Ontology enRIchment anaLysis and visuaLizAtion tool) enables enric
 4. Explore enriched GO terms and export results.
 
 ---
-
-## <span style="color: aqua;">6. Protein-Protein Interaction (PPI) Networks</span>
 
 ## <span style="color: aqua;">6. Protein-Protein Interaction (PPI) Networks</span>
 
