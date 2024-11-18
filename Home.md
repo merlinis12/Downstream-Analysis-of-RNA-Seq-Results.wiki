@@ -430,9 +430,9 @@ head(drug_results)
 ---
 
 
-## 6. VALIDATE, VALIDATE, VALIDATE
+## 8. VALIDATE, VALIDATE, VALIDATE
 
-> [!REMINDER]  
+> [!TIP]  
 > As exciting as RNA-seq analyses are, let’s not forget that they’re just the beginning of the story! The patterns we uncovered—whether they’re differentially expressed genes or enriched pathways—are powerful predictions, but they need **experimental validation**. Techniques like qPCR, western blotting, or functional assays are essential to confirm these findings and bring your research full circle. Remember, validation turns data into discovery and predictions into impactful science!
 
 ---
