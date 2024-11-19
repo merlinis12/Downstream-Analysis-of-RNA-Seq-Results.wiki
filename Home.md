@@ -322,9 +322,9 @@ We are going to look at the following data:
 
 ## <span style="color: aqua">7. Drug Repurposing<span>
 
-https://www.bioconductor.org/packages/devel/bioc/vignettes/cogena/inst/doc/cogena-vignette_html.html
 
-https://cran.r-project.org/web/packages/DTSEA/vignettes/DTSEA.html
+
+
 
 > :brain: TO REMEMBER
 >
@@ -332,7 +332,18 @@ https://cran.r-project.org/web/packages/DTSEA/vignettes/DTSEA.html
 
 To perform drug repurposing in R using a list of differentially expressed genes, you can leverage packages like "DrugVsDisease" or "enrichR" to compare your gene expression signature against large drug perturbation datasets like the [LINCS L1000](https://lincsportal.ccs.miami.edu/signatures/datasets/LDG-1188), identifying drugs that show a significantly reversed expression pattern compared to your disease gene set, essentially indicating potential therapeutic applications for those drugs in the disease context. 
 
-**Key steps:**
+We are going to discuss a couple of examples:
+
+1. [cogena, a workflow for gene set enrichment analysis of co-expressed genes](https://www.bioconductor.org/packages/devel/bioc/vignettes/cogena/inst/doc/cogena-vignette_html.html): Co-expressed gene-set enrichment analysis, cogena, is a workflow for gene set enrichment analysis of co-expressed genes. 
+
+>[!NOTE]
+> **Gene co-expression analysis** is a data analysis technique that helps identify groups of genes with **similar expression patterns** across several different conditions
+
+2. [The Drug Target Set Enrichment Analysis (DTSEA)](https://cran.r-project.org/web/packages/DTSEA/vignettes/DTSEA.html): DTSEA is a novel tool used to identify the most effective drug set against a particular disease based on the Gene Set Enrichment Analysis (GSEA).
+
+
+
+**Key steps for a more general R pipeline:**
 
 **Prepare your gene list:**
 - Ensure your differentially expressed genes are ranked based on their fold change or significance level (p-value).
@@ -348,87 +359,40 @@ To perform drug repurposing in R using a list of differentially expressed genes,
 **Enrichment analysis:**
 - Employ packages like "enrichR" to identify pathways or gene sets significantly enriched within your differentially expressed genes, which can further guide drug repurposing by identifying potential therapeutic targets. 
 
-
 **R packages to consider:**
 
 - `DrugVsDisease`: A dedicated package for drug repurposing analysis using gene expression signatures, calculating enrichment scores based on drug-induced gene expression changes. 
-- `clusterProfiler`: Offers gene set enrichment analysis functionalities that can be used to identify pathways associated with your differentially expressed genes. 
+ 
 
 ```R
 # Load libraries
 
 library(DrugVsDisease)
-
 library(enrichR)
-
-
 
 # Load your differentially expressed genes (DEG) data
 
 DEG <- read.csv("DEG_list.csv") 
 
-
-
 # Access LINCS L1000 data (you might need to download and process this separately)
-
 lincs_data <- load_lincs_data() 
 
-
-
 # Calculate similarity scores for each drug against your DEG list
-
 drug_scores <- calculate_similarity(DEG, lincs_data)
 
-
-
 # Identify top potential repurposing drugs
-
 top_drugs <- drug_scores %>% 
-
     arrange(similarity_score) %>% 
-
     head(n = 10) 
 
-
-
 # Perform pathway enrichment analysis on your DEG list 
-
 enrichment_results <- enrichPathway(DEG$gene_id,  
-
-                                   organism = "Homo sapiens", 
-
-                                   pvalueCutoff = 0.05) 
-
-
+                                    organism = "Homo sapiens", 
+                                    pvalueCutoff = 0.05) 
 
 # Analyze the results to identify potential therapeutic pathways 
-
 plot_enrichment(enrichment_results)
 
-```
-
-> [!IMPORTANT]
-> - Interpret results based on the known biology of your disease and the target drugs.
-> - Further experimental validation is necessary to confirm potential drug repurposing candidates identified computationally.
-
-### 4.2 Drug Repurposing in R
-```R
-# Install and use drugfindR
-devtools::install_github("MaayanLab/drugfindR")
-library(drugfindR)
-
-# Example: Search for drugs targeting upregulated genes
-upregulated_genes <- c("EGFR", "VEGFA", "STAT3")
-drug_results <- drugfindR::find_drugs(upregulated_genes)
-
-# View results
-head(drug_results)
-```
-
-### 4.3 No-Code Alternative: LINCS L1000 Platform
-1. Access [LINCS L1000](https://clue.io/).
-2. Upload a list of DEGs or ranked genes.
-3. Discover drug perturbations that match or reverse your signature.
 
 ---
 
