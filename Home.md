@@ -392,7 +392,7 @@ enrichment_results <- enrichPathway(DEG$gene_id,
 
 # Analyze the results to identify potential therapeutic pathways 
 plot_enrichment(enrichment_results)
-
+```
 
 ---
 
