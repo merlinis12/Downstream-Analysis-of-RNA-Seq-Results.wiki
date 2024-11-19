@@ -142,6 +142,9 @@ Gene expression analysis results often look like this:
 - Some are **upregulated**.
 - Some **don’t change** at all.
 
+
+**The Challenge:**
+
 Not all changes are significant, and some might not be differentially expressed at all. 
 
 There are some methods, called **Over-Representation Analysis (ORA) methods** that allow to first filter your results, by significance and fold change, to keep only differentially expressed genes.
